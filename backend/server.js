@@ -1,19 +1,37 @@
 require('dotenv').config();
 const express = require('express');
-const cors = require('cors');
 
 const app = express();
 
-app.use(
-  cors({
-    origin: [
-      'http://localhost:3000',
-      process.env.FRONTEND_URL, // e.g. https://kshitij-sharma-19.github.io
-    ].filter(Boolean),
-    credentials: true,
-  })
-);
+const allowedOrigins = new Set([
+  'http://localhost:3000',
+  'https://kshitij-sharma-19.github.io',
+  ...(process.env.FRONTEND_URL
+    ? [process.env.FRONTEND_URL.trim().replace(/\/+$/, '')]
+    : []),
+]);
+
+app.use((req, res, next) => {
+  const origin = req.headers.origin;
+  if (origin && allowedOrigins.has(origin)) {
+    res.setHeader('Access-Control-Allow-Origin', origin);
+    res.setHeader('Vary', 'Origin');
+  }
+  res.setHeader('Access-Control-Allow-Methods', 'GET, POST, PUT, DELETE, OPTIONS');
+  res.setHeader('Access-Control-Allow-Headers', 'Content-Type, Authorization');
+  res.setHeader('Access-Control-Allow-Credentials', 'true');
+
+  if (req.method === 'OPTIONS') {
+    return res.status(204).end();
+  }
+  next();
+});
+
 app.use(express.json());
+
+app.get('/', (req, res) => {
+  res.json({ status: 'ok', message: 'Job Agent API is running' });
+});
 
 app.use('/api/applications', require('./routes/applications'));
 app.use('/api/jobs', require('./routes/jobs'));
