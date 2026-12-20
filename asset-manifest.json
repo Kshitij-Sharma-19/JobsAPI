@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/JobsAPI/tree/deploy/static/css/main.54724f9b.css",
+    "main.js": "/JobsAPI/tree/deploy/static/js/main.ad7d3509.js",
+    "index.html": "/JobsAPI/tree/deploy/index.html",
+    "main.54724f9b.css.map": "/JobsAPI/tree/deploy/static/css/main.54724f9b.css.map",
+    "main.ad7d3509.js.map": "/JobsAPI/tree/deploy/static/js/main.ad7d3509.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.54724f9b.css",
+    "static/js/main.ad7d3509.js"
+  ]
+}
