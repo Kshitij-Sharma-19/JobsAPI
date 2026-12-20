@@ -4,6 +4,11 @@ const { db } = require('../db/firebase.js');
 
 const COLLECTION = 'applications';
 
+const JOBSPY_URL =
+  process.env.JOBSPY_SERVICE_URL |
+  process.env.JOBSPY_API_URL ||
+  'http://localhost:8000';
+
 // GET all
 router.get('/', async (req, res) => {
   try {
