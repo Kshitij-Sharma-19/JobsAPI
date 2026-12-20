@@ -1,6 +1,6 @@
 import axios from 'axios';
 
-const BASE = process.env.REACT_APP_API_URL || '';
+const BASE = process.env.REACT_APP_API_URL || 'http://localhost:5000';
 
 export const getJobs = (params) => axios.get(`${BASE}/api/jobs`, { params });
 export const autoApply = (data) => axios.post(`${BASE}/api/jobs/auto-apply`, data);
