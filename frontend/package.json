@@ -14,7 +14,7 @@
     "react-scripts": "5.0.1",
     "web-vitals": "^2.1.4"
   },
-  "homepage": "https://Kshitij-Sharma-19.github.io/JobsAPI/tree/deploy",
+  "homepage": "https://kshitij-sharma-19.github.io/JobsAPI",
   "scripts": {
     "start": "react-scripts start",
     "build": "react-scripts build",
