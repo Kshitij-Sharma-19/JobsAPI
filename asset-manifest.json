@@ -1,13 +1,13 @@
 {
   "files": {
     "main.css": "/JobsAPI/static/css/main.54724f9b.css",
-    "main.js": "/JobsAPI/static/js/main.54c57028.js",
+    "main.js": "/JobsAPI/static/js/main.b61da8c2.js",
     "index.html": "/JobsAPI/index.html",
     "main.54724f9b.css.map": "/JobsAPI/static/css/main.54724f9b.css.map",
-    "main.54c57028.js.map": "/JobsAPI/static/js/main.54c57028.js.map"
+    "main.b61da8c2.js.map": "/JobsAPI/static/js/main.b61da8c2.js.map"
   },
   "entrypoints": [
     "static/css/main.54724f9b.css",
-    "static/js/main.54c57028.js"
+    "static/js/main.b61da8c2.js"
   ]
 }
